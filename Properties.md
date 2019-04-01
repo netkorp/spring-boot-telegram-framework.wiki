@@ -1,6 +1,6 @@
 > **_NOTE:_**  Properties with **\*** are mandatory.
 
-| Property | Decription | Default |
+| Property | Description | Default |
 | --- | --- | --- |
 | telegram.bots.username **\*** | Credentials of your bot |  |
 | telegram.bots.token **\*** | Credentials of your bot  |  |
