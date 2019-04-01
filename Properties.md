@@ -1,4 +1,4 @@
-The framework includes some properties for making your bot more configurable. These properties are:
+The framework includes some properties for making your bot more configurable. These properties are shown in the table below.
 
 > **_NOTE:_**  Properties with **\*** are mandatory.
 
