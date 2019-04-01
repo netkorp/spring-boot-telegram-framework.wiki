@@ -1,5 +1,3 @@
-# Properties
-
 > **_NOTE:_**  Properties with **\*** are mandatory.
 
 | Property | Decription | Default |
