@@ -1,4 +1,4 @@
-The framework includes some properties for making your bot more configurable. These properties are shown in the table below.
+[Spring Boot Telegram Framework](https://github.com/netkorp/spring-boot-telegram-framework) includes some properties for making your bot more configurable. These properties are shown in the table below.
 
 > **_NOTE:_**  Properties with **\*** are mandatory.
 
