@@ -1,3 +1,5 @@
+The framework includes some properties for making your bot more configurable. These properties are:
+
 > **_NOTE:_**  Properties with **\*** are mandatory.
 
 | Property | Description | Default |
