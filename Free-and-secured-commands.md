@@ -1,1 +1,5 @@
-Under construction...
+Attending to the users that can use the commands, these can be classified in two types: the free commands and the secured ones. Free commands are those that can be executed by any users. While the secured commands are those that can only be executed by users authorized by the bot.
+
+By default, all commands are secured, except for the [[/howami|Default-commands]] command. The property `telegram.commands.free` (See properties [[here|Properties]]) is used to control the free commands available in your bot.
+
+In addition, for own commands you can use the `free` attribute of the `@TelegramCommand` annotation as shown in [OwnHelpCommand.java](https://github.com/netkorp/spring-boot-telegram-framework/blob/76d58f6553dc1df179793a7f1455134f24a3b329/spring-boot-telegram-framework-samples/override-basic-command/src/main/java/com/github/netkorp/overridebasiccommand/commands/OwnHelpCommand.java#L11)
