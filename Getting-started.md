@@ -33,7 +33,7 @@ With the previous code, our bot will respond "This is an example" when the user 
 
 # Security
 
-Henceforth, our bot will be able to respond to the [[default commands|Default-commands]] and to our `/example` command defined above. But, it is not possible to invoke our command yet, because by default all commands are secure. It means that only authorized users can access our commands. To solve this, we have two options: **unsecure our commands** or **authorize some users to use them**. More information about secure and non-secure commands [[here]|Secure-and-non-secure-commands].
+Henceforth, our bot will be able to respond to the [[default commands|Default-commands]] and to our `/example` command defined above. But, it is not possible to invoke our command yet, because by default all commands are secure. It means that only authorized users can access our commands. To solve this, we have two options: **unsecure our commands** or **authorize some users to use them**. More information about secure and non-secure commands [[here|Secure-and-non-secure-commands]].
 
 # Conclusions
 
