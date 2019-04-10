@@ -9,4 +9,4 @@ telegram.commands.non-secure[0]=command1
 telegram.commands.non-secure[1]=command2
 ```
 
-In addition, for your own commands you can set the `secure` attribute of the `@TelegramCommand` annotation to `false` as shown in [OwnHelpCommand.java](https://github.com/netkorp/spring-boot-telegram-framework/blob/76d58f6553dc1df179793a7f1455134f24a3b329/spring-boot-telegram-framework-samples/override-basic-command/src/main/java/com/github/netkorp/overridebasiccommand/commands/OwnHelpCommand.java#L11).
+In addition, for your own commands you can set the `secure` attribute of the `@TelegramCommand` annotation to `false` as shown in [OwnHelpCommand.java](https://github.com/netkorp/spring-boot-telegram-framework/blob/4823508ee4d04cf2b081b39f1e6170fd18dded55/spring-boot-telegram-framework-samples/override-basic-command/src/main/java/com/github/netkorp/overridebasiccommand/commands/OwnHelpCommand.java#L11).
