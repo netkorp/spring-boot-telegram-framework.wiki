@@ -6,5 +6,5 @@ Information related to the commands here:
 * [[Name of commands | Name-of-commands]]
 * [[Command groups | Command-groups]]
 * [[Command types | Command-types]]
-   * [[Simple commands | Simple-commands]]
-   * [[Multistage commands | Multistage-commands]]
+  * [[Simple commands | Simple-commands]]
+  * [[Multistage commands | Multistage-commands]]
